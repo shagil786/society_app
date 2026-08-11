@@ -1,5 +1,5 @@
-# society_app
-Society app for people
+# Society App
+Placeholder for a community society app.
 
 ## Status
 
